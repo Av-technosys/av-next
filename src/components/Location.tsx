@@ -16,9 +16,10 @@ export function Locations() {
           </div>
           <p className="text-center text-lg font-medium md:text-xl">INDIA</p>
           <p className="text-center text-sm">
-            238, 2nd floor, Purani Chungi, <br />
-            DCM Road, Vaishali Nagar, <br />
-            Jaipur, Rajasthan, 302017 <br />
+            Plot no.245, lane no. 7, Gandhi Path Rd, <br />
+            near by Narayan ji gajak wala, <br />
+            Guru Jhambeshwar Nagar A, <br />
+            Jaipur, Rajasthan 302021 <br />
             +91 9983034111
           </p>
         </div>
