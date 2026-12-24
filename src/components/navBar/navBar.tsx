@@ -86,10 +86,10 @@ export function InfoNav() {
     <div className="mx-auto flex w-full max-w-screen-2xl justify-end gap-3 px-4 py-1 sm:gap-6">
       <Link
         className="ml-auto flex w-fit items-center gap-2 text-[9px] hover:underline md:text-base"
-        href="mailto:info@avtechnosys.com"
+        href="mailto:akansha@avtechnosys.com"
       >
         <TEmail className="size-4 text-blue-600 md:size-8" />
-        info@avtechnosys.com
+        akansha@avtechnosys.com
       </Link>
       <Link
         className="ml-auto flex w-fit items-center gap-2 text-[9px] hover:underline sm:ml-0 md:text-base"

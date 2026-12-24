@@ -21,8 +21,8 @@ export async function sendLeadMail({ name, email, number, message, slug }) {
     });
 
     const mailOptions = {
-      from: '"AV Technosys" <info@avtechnosys.com>',
-      to: ['info@avtechnosys.com'],
+      from: '"AV Technosys" <akansha@avtechnosys.com>',
+      to: ['akansha@avtechnosys.com'],
       bcc: ['ashish@avtechnosys.com'],
       subject: '🚀 New Lead Received!',
       html: `

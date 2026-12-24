@@ -58,7 +58,7 @@ const ContactUsCardData: ContactUsCard[] = [
     link: 'mailto:sales@avtechnosys.com',
     icon: TChatSupport,
     image: './SupportIcon.png',
-    buttonText: 'info@avtechnosys.com',
+    buttonText: 'akansha@avtechnosys.com',
   },
   {
     title: 'Visit Us',
