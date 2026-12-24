@@ -41,11 +41,11 @@ export function CEOInfo() {
             <p className="text-xl font-semibold">Akansha Agrawal</p>
             <p className="font-medium">Founder</p>
             <Link
-              href="mailto:info@avtechnosys.com"
+              href="mailto:akansha@avtechnosys.com"
               className="flex items-center gap-1 text-base"
             >
               <TEmail size={22} color="black" />
-              info@avtechnosys.com
+              akansha@avtechnosys.com
             </Link>
             <Link
               href=" tel:+917877727352"
